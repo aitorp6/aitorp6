@@ -1,4 +1,4 @@
-# Hi, I'm Aitor 👋
+# Hi, I'm Aitor Paleo👋
 
 I am an algorithmic trader and software developer focused on building high-performance trading tools, market data pipelines, and custom analytical add-ons in **C#** for **NinjaTrader 8**.
 
@@ -13,6 +13,7 @@ I am an algorithmic trader and software developer focused on building high-perfo
 
 ### 🛠️ Tech Stack & Platforms
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![NinjaTrader 8](https://img.shields.io/badge/NinjaTrader_8-FF6600?style=for-the-badge&logoColor=white)
