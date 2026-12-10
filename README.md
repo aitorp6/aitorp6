@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Aitor 👋
 
-<!--
-**aitorp6/aitorp6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an algorithmic trader and software developer focused on building high-performance trading tools, market data pipelines, and custom analytical add-ons in **C#** for **NinjaTrader 8**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 What I Build
+- **Custom Indicators & Strategies:** Designing and coding NinjaScript indicators, automated execution logic, and analytical overlays in C#.
+- **Market Data & Backtesting Infrastructure:** Building standalone utilities to extract, clean, and structure historical OHLCV data for quantitative research and strategy validation.
+- **Quantitative Workflow Automation:** Turning raw market feeds into reliable datasets and actionable trading tools.
+
+---
+
+### 🛠️ Tech Stack & Platforms
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![NinjaTrader 8](https://img.shields.io/badge/NinjaTrader_8-FF6600?style=for-the-badge&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 🚀 Featured Project
+
+#### 📈 [ChartDataLogger](https://github.com/aitorp6/ChartDataLogger)
+> *Fast, standalone NinjaTrader 8 Add-On to download and export historical OHLCV market data directly to clean CSV files without requiring open charts.*
+
+- Built in **C# / NinjaScript** for seamless integration inside NinjaTrader 8.
+- Streamlines historical data extraction for external backtesting, quantitative analysis, and strategy research.
+
+---
+
+### 📈 GitHub Activity
+
+![Aitor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aitorp6&show_icons=true&theme=tokyonight&hide_border=true)
