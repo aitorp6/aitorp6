@@ -33,4 +33,7 @@ I am an algorithmic trader and software developer focused on building high-perfo
 
 ### 📈 GitHub Activity
 
-![Aitor's GitHub Stats](profile/stats.svg)
+<p align="left">
+  <img src="profile/stats.svg" alt="Aitor's GitHub Stats" height="165" />
+  <img src="profile/top-langs.svg" alt="Top Languages" height="165" />
+</p>
