@@ -33,4 +33,4 @@ I am an algorithmic trader and software developer focused on building high-perfo
 
 ### 📈 GitHub Activity
 
-![Aitor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aitorp6&show_icons=true&theme=tokyonight&hide_border=true)
+![Aitor's GitHub Stats](profile/stats.svg)
